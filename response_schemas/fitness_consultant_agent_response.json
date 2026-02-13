@@ -1,0 +1,16 @@
+{
+  "agent_name": "Fitness Consultant Agent",
+  "agent_id": "698efcf7ed4ba4329f3825a1",
+  "description": "Provides personalized workout planning and nutrition guidance based on user goals, fitness level, preferences, and constraints. Remembers conversation context to give progressive, adaptive advice.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "category": "string"
+  },
+  "example_response": {
+    "response": "The fitness consultant's response with workout plans, nutrition advice, or general fitness guidance",
+    "category": "Category of the response: workout, nutrition, general, or motivation"
+  }
+}

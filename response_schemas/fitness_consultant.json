@@ -1,0 +1,10 @@
+{
+  "agent_name": "Fitness Consultant Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "response": "string - The fitness consultant's response with workout plans, nutrition advice, or general fitness guidance",
+    "category": "string - Category: workout, nutrition, general, or motivation"
+  }
+}

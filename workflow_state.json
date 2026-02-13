@@ -1,0 +1,15 @@
+{
+  "agents": {
+    "fitness_consultant": {
+      "agent_id": "698efcf7ed4ba4329f3825a1",
+      "name": "Fitness Consultant Agent",
+      "type": "single",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "has_voice": false,
+      "has_image_output": false,
+      "has_file_output": false,
+      "has_schedule": false
+    }
+  }
+}
